@@ -295,32 +295,25 @@
       border-bottom: 2px solid var(--secondary);
     }
     
-    .section-img {
-      margin: 30px 0 10px;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-    .section-img img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    
-    .conclusion-container {
+    /* conclusion + map layout (identical to previous) */
+    .conclusion-with-map {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 50px;
-      margin-bottom: 60px;
-      align-items: start;
+      gap: 40px;
+      margin: 60px auto;
+      align-items: stretch;
     }
     .conclusion-text {
       background: var(--white);
-      padding: 50px;
+      padding: 45px;
       border-radius: var(--radius);
       box-shadow: var(--shadow);
-      position: relative;
       border-top: 5px solid var(--primary);
+      transition: var(--transition);
+    }
+    .conclusion-text:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
     }
     .conclusion-text h2 {
       color: var(--dark);
@@ -331,22 +324,28 @@
       align-items: center;
       gap: 15px;
     }
-    .conclusion-map {
+    .map-container {
+      background: var(--white);
       border-radius: var(--radius);
       overflow: hidden;
       box-shadow: var(--shadow);
-      height: 100%;
-      min-height: 400px;
       transition: var(--transition);
+      border-top: 5px solid var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
     }
-    .conclusion-map:hover {
+    .map-container:hover {
       transform: translateY(-5px);
       box-shadow: var(--shadow-hover);
     }
-    .conclusion-map img {
+    .map-container iframe {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      min-height: 380px;
+      border-radius: 12px;
+      display: block;
     }
     
     .testimonial {
@@ -377,17 +376,18 @@
       font-size: 1.1rem;
     }
     
-    .footer {
+    /* FOOTER — standalone, exactly as previous style */
+    .site-footer {
       background: var(--white);
       padding: 60px 40px;
-      margin-top: 80px;
+      margin: 80px auto 40px;
       border-radius: var(--radius);
       box-shadow: var(--shadow);
       text-align: center;
       position: relative;
       overflow: hidden;
     }
-    .footer::before {
+    .site-footer::before {
       content: '';
       position: absolute;
       top: 0; left: 0; width: 100%; height: 5px;
@@ -431,7 +431,7 @@
     }
     
     @media (max-width: 992px) {
-      .intro-container, .conclusion-container { grid-template-columns: 1fr; }
+      .intro-container, .conclusion-with-map { grid-template-columns: 1fr; }
       .header-section h1 { font-size: 2.3rem; }
     }
     @media (max-width: 768px) {
@@ -450,7 +450,7 @@
       <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzVGTanppmh6ezuuligWt9thnEc6YpkstivUOkQbmNss9EtWZRypB0jKhC6Cfb3Rd406XPwLUB1WBQ3TtFe-jfrUOfwFFpDNuRdhODFjl1k1CuwsgakjwcG4OloqUAkTJ5NseLK1-kyEmbkFfRhL3W_nYMQp5QtV5jE4RDeLStEQatGWSktlozaUHMKI_v/s500/LOGO-ACE-Blue1.png" alt="Edibles for wellness">
     </a>
     <div class="brand-text">
-      <h1 class="brand-name">Edibles </h1>
+      <h1 class="brand-name">Alaska Cannabis Exchange</h1>
       <div class="brand-tagline">Anchorage, AK · wellness & relaxation</div>
     </div>
   </div>
@@ -461,7 +461,7 @@
 <!-- Introduction section (first paragraph + first link) -->
 <main class="container intro-container fade-in">
   <article class="intro-text">
-    <p>Edibles have become a popular option for individuals seeking natural ways to support wellness and relaxation. Unlike other consumption methods, edibles provide a discreet, flavorful, and long-lasting experience that fits easily into daily routines. In places like Anchorage, AK, <strong><a href="https://alaskacannabisexchange.com/" class="article-link">flavoured cannabis edibles </a></strong>in Anchorage , AK are widely appreciated for their ability to promote calmness, reduce stress, and enhance overall well-being. Whether infused with CBD or other cannabinoids, edibles offer a balanced approach to relaxation without the need for smoking or vaping.</p>
+    <p>Edibles have become a popular option for individuals seeking natural ways to support wellness and relaxation. Unlike other consumption methods, edibles provide a discreet, flavorful, and long-lasting experience that fits easily into daily routines. In places like Anchorage, AK, <strong><a href="https://alaskacannabisexchange.com/" class="article-link">flavoured cannabis edibles</a></strong> in Anchorage, AK are widely appreciated for their ability to promote calmness, reduce stress, and enhance overall well-being. Whether infused with CBD or other cannabinoids, edibles offer a balanced approach to relaxation without the need for smoking or vaping.</p>
   </article>
   <figure class="intro-image">
     <img src="https://www.irishexaminer.com/cms_media/module_img/9446/4723133_19_seoimageog_iStock-1481721996.jpg" alt="CBD gummies and chocolates">
@@ -504,7 +504,7 @@
 <!-- mid‑article second link inserted here (exactly as requested) -->
 <article class="container section fade-in">
   <div class="section-header"><div class="section-icon"><i class="fas fa-calendar-alt"></i></div><h2>Integrating Edibles into Daily Routines</h2></div>
-  <p>One of the advantages of edibles is their versatility. They can be easily incorporated into daily routines, whether as a mid-day stress reliever or an evening relaxation aid. Unlike concentrates, which may require specific equipment, edibles are simple to use and require no preparation. This convenience makes them an accessible option for individuals who want to maintain a consistent wellness routine without disruption. To explore a variety of options, visit <strong><a href="https://rankorbits.github.io/Alaska-Cannabis-Exchange/" class="article-link">best quality concentrates</a></strong>.</p>
+  <p>One of the advantages of edibles is their versatility. They can be easily incorporated into daily routines, whether as a mid-day stress reliever or an evening relaxation aid. Unlike concentrates, which may require specific equipment, edibles are simple to use and require no preparation. This convenience makes them an accessible option for individuals who want to maintain a consistent wellness routine without disruption. To explore a variety of options, visit <strong><a href="https://alaskacannabisexchange.com/concentrates/" class="article-link">best quality concentrates</a></strong>.</p>
 </article>
 
 <article class="container section fade-in">
@@ -533,17 +533,24 @@
   <div class="testimonial-author">— Sarah K., Anchorage</div>
 </section>
 
-<!-- Conclusion section with third link (exact wording) -->
-<section class="container conclusion-container fade-in">
+<!-- ========== CONCLUSION + MAP (professional, side by side) ========== -->
+<section class="container conclusion-with-map fade-in">
+  <!-- conclusion text (exact wording + third link) -->
   <article class="conclusion-text">
     <h2><i class="fas fa-check-circle" style="color: var(--primary);"></i> Conclusion</h2>
     <p>Edibles offer a unique and effective way to support wellness and relaxation through their long-lasting effects, ease of use, and versatility. From reducing stress and improving sleep to enhancing physical comfort, they provide a comprehensive solution for modern lifestyles. In Anchorage, AK, the availability of Edibles in Anchorage, AK allows individuals to explore a range of options tailored to their needs. When combined with products like concentrates, topicals, CBD, CBD apparel, and accessories, edibles become part of a holistic approach to health and relaxation. By understanding how to use them responsibly, individuals can enjoy their benefits and create a balanced, stress-free lifestyle. For premium-quality edibles, visit <strong><a href="https://alaskacannabisexchange.com/edibles/" class="article-link">quality edibles</a></strong>.</p>
-  
+  </article>
 
-<!-- Footer (brand contact, same style) -->
-<footer class="container footer fade-in">
+  <!-- your map embedded (exactly the same style, using your provided iframe) -->
+  <div class="map-container">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1922.509676528969!2d-149.90585439999998!3d61.1934441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x56c897c23e8953af%3A0xa07bb8b23a1ad3e8!2sAlaska%20Cannabis%20Exchange!5e0!3m2!1sen!2s!4v1773853545217!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<!-- ========== STANDALONE FOOTER (separate, at the very bottom) ========== -->
+<footer class="container site-footer fade-in">
   <div class="contact-buttons">
-    <a href="https://alaskacannabisexchange.com/" class="contact-btn"><i class="fas fa-globe"></i> alaskacannabisexchange</a>
+    <a href="(907) 301-4208" class="contact-btn"><i class="fas fa-phone"></i> (907) 301-4208</a>
     <a href="https://alaskacannabisexchange.com/contact-us/" class="contact-btn"><i class="fas fa-envelope"></i> retail@cannabisace.com</a>
   </div>
   <div class="footer-info">
